@@ -1,4 +1,4 @@
 Welcome to the sunumbra wiki!
 This is the main page for the development of sunumbra.
 
-[[hello]]
+[[Commandments of Design]]
